@@ -1,0 +1,1723 @@
+[
+    {
+        "category": "Network",
+        "if": {
+            "internet_down": true,
+            "wifi_on": true,
+            "router_lights_off": true
+        },
+        "then": "Router Power Issue",
+        "steps": [
+            "Check power cable",
+            "Try different outlet",
+            "Restart router"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "printer_error": true,
+            "paper_loaded": true,
+            "ink_full": true
+        },
+        "then": "Driver Corruption",
+        "steps": [
+            "Uninstall printer driver",
+            "Download latest driver",
+            "Reinstall and restart"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Performance",
+        "if": {
+            "pc_slow": true,
+            "ram_usage_high": true
+        },
+        "then": "Resource Exhaustion",
+        "steps": [
+            "Close background apps",
+            "Check Task Manager",
+            "Consider RAM upgrade"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "monitor_black": true,
+            "power_light_on": true,
+            "cable_plugged": true
+        },
+        "then": "Display Signal Fault",
+        "steps": [
+            "Reseat HDMI/DP cable",
+            "Try different port",
+            "Check GPU"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "login_failed": true,
+            "correct_password": true,
+            "account_locked": true
+        },
+        "then": "Account Lockout",
+        "steps": [
+            "Contact Administrator",
+            "MFA verification",
+            "Password reset"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "website_down": true,
+            "dns_error": true,
+            "other_sites_work": true
+        },
+        "then": "DNS Resolution Conflict",
+        "steps": [
+            "Flush DNS (ipconfig /flushdns)",
+            "Change DNS to 8.8.8.8",
+            "Restart browser"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "laptop_not_charging": true,
+            "ac_plugged": true,
+            "charge_light_off": true
+        },
+        "then": "Power Adapter Failure",
+        "steps": [
+            "Test with another charger",
+            "Check port pins",
+            "Reset battery"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "blue_screen": true,
+            "recent_update": true,
+            "after_reboot": true
+        },
+        "then": "Driver/Update Conflict",
+        "steps": [
+            "Boot in Safe Mode",
+            "Roll back update",
+            "Run SFC /scannow"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "no_sound": true,
+            "speakers_on": true,
+            "volume_max": true
+        },
+        "then": "Audio Driver Issue",
+        "steps": [
+            "Check Device Manager",
+            "Enable Controller",
+            "Update drivers"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "email_error": true,
+            "smtp_fail": true,
+            "internet_on": true
+        },
+        "then": "Email Configuration Error",
+        "steps": [
+            "Verify SMTP settings",
+            "Check port 465/587",
+            "Check SSL"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "keyboard_dead": true,
+            "liquid_spill": true
+        },
+        "then": "Liquid Damage",
+        "steps": [
+            "Power off",
+            "Clean with alcohol",
+            "Hardware replacement"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "app_crash": true,
+            "disk_space_low": true
+        },
+        "then": "Insufficient Temp Storage",
+        "steps": [
+            "Disk Cleanup",
+            "Delete Temp files",
+            "Move files to cloud"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "wifi_weak": true,
+            "near_router": true,
+            "dense_network": true
+        },
+        "then": "Frequency Interference",
+        "steps": [
+            "Switch to 5GHz",
+            "Change channel (1/6/11)",
+            "Move router"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Performance",
+        "if": {
+            "pc_overheating": true,
+            "fan_loud": true,
+            "dusty_vents": true
+        },
+        "then": "Thermal Throttling",
+        "steps": [
+            "Clean vents with air",
+            "Check fan",
+            "New thermal paste"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "mouse_jumpy": true,
+            "wireless_mouse": true,
+            "battery_low": true
+        },
+        "then": "Weak Battery Signal",
+        "steps": [
+            "Replace batteries",
+            "Move USB dongle",
+            "Check surface"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "file_corrupt": true,
+            "external_drive": true,
+            "io_error": true
+        },
+        "then": "File System Damage",
+        "steps": [
+            "Run CHKDSK /f",
+            "Try another port",
+            "Data scan"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "vpn_fail": true,
+            "credentials_ok": true
+        },
+        "then": "Protocol Port Blocking",
+        "steps": [
+            "Switch to OpenVPN (TCP)",
+            "Disable firewall",
+            "Check ISP"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "scanner_missing": true,
+            "usb_fixed": true,
+            "software_open": true
+        },
+        "then": "TWAIN Driver Error",
+        "steps": [
+            "Restart WIA service",
+            "Reset USB",
+            "Reinstall"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "random_reboot": true,
+            "high_temp": true,
+            "burning_smell": true
+        },
+        "then": "PSU Failure",
+        "steps": [
+            "Unplug immediately",
+            "Test PSU",
+            "Replace unit"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "popups_everywhere": true,
+            "pc_slow": true,
+            "weird_icons": true
+        },
+        "then": "Malware Infection",
+        "steps": [
+            "Run AV scan",
+            "Disconnect WiFi",
+            "Check startup"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "disc_error": true,
+            "tray_opens": true,
+            "disc_clean": true
+        },
+        "then": "Optical Lens Failure",
+        "steps": [
+            "Use cleaning disc",
+            "Update firmware",
+            "Replace drive"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "webcam_blurry": true,
+            "lens_clean": true
+        },
+        "then": "Auto-focus/Sensor Issue",
+        "steps": [
+            "Increase lighting",
+            "Adjust settings",
+            "Update driver"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "excel_freeze": true,
+            "large_file": true
+        },
+        "then": "Calculation Overload",
+        "steps": [
+            "Set Manual Calc",
+            "Remove formatting",
+            "Split file"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "mic_quiet": true,
+            "settings_high": true,
+            "hardware_ok": true
+        },
+        "then": "Software Gain Conflict",
+        "steps": [
+            "Disable Exclusive Mode",
+            "Check Mic Boost",
+            "Privacy settings"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "no_power": true,
+            "plugged_in": true,
+            "no_lights": true
+        },
+        "then": "Power Circuit Failure",
+        "steps": [
+            "Check fuse",
+            "Reset power strip",
+            "Internal fuse"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "laptop_wont_boot": true,
+            "no_fan_noise": true,
+            "battery_removed": false
+        },
+        "then": "Battery/Power IC Failure",
+        "steps": [
+            "Remove battery",
+            "Hold power 30s",
+            "Plug AC"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "monitor_flickering": true,
+            "cable_tight": true,
+            "refresh_rate_high": true
+        },
+        "then": "GPU Driver Incompatibility",
+        "steps": [
+            "Reduce refresh rate",
+            "Update GPU driver",
+            "Try another cable"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "keyboard_repeating_keys": true,
+            "sticky_keys_off": true
+        },
+        "then": "Mechanical Key Failure",
+        "steps": [
+            "Clean keyboard with air",
+            "Test OSK",
+            "Check obstructions"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "touchpad_not_working": true,
+            "external_mouse_works": true
+        },
+        "then": "Touchpad Disabled/Driver Issue",
+        "steps": [
+            "Check Fn toggle",
+            "Check Settings",
+            "Reinstall I2C driver"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "external_hdd_not_detected": true,
+            "usb_port_ok": true,
+            "light_blinking": true
+        },
+        "then": "Drive Initialisation Error",
+        "steps": [
+            "Disk Management",
+            "Assign letter",
+            "Check Online status"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "pc_beeping_at_startup": true,
+            "no_display": true
+        },
+        "then": "POST Memory Error",
+        "steps": [
+            "Power off",
+            "Reseat RAM sticks",
+            "Check beep codes"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "battery_swollen": true,
+            "case_bulging": true
+        },
+        "then": "Critical Battery Failure",
+        "steps": [
+            "Unplug now",
+            "Isolate device",
+            "Contact support"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "ssd_running_hot": true,
+            "heavy_usage": true
+        },
+        "then": "M.2 Thermal Throttling",
+        "steps": [
+            "Install heatsink",
+            "Improve airflow",
+            "Update firmware"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "printer_jammed": true,
+            "path_clear": false
+        },
+        "then": "Physical Paper Obstruction",
+        "steps": [
+            "Open panels",
+            "Pull gently",
+            "Check rollers"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "scanner_lines": true,
+            "glass_clean": true
+        },
+        "then": "CCD Sensor Calibration Error",
+        "steps": [
+            "Reset settings",
+            "White calibration",
+            "Consult tech"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "docking_station_fail": true,
+            "power_connected": true
+        },
+        "then": "Firmware Mismatch",
+        "steps": [
+            "Update dock firmware",
+            "Restart laptop",
+            "Check TB3/4"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "fan_grinding_noise": true
+        },
+        "then": "Bearing Failure",
+        "steps": [
+            "Check wires",
+            "Clean dust",
+            "Replace fan"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "usb_port_loose": true,
+            "intermittent_connect": true
+        },
+        "then": "Physical Port Damage",
+        "steps": [
+            "Try different port",
+            "Use USB hub",
+            "Motherboard repair"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "bios_time_reset": true,
+            "boot_fail": true
+        },
+        "then": "CMOS Battery Dead",
+        "steps": [
+            "Replace CR2032",
+            "Reset clock",
+            "Save BIOS settings"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "blue_tint_screen": true,
+            "night_light_off": true
+        },
+        "then": "Color Profile Error",
+        "steps": [
+            "Reset OSD",
+            "Check Windows Color Mgmt",
+            "Change cable"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "headphones_one_side": true,
+            "jack_cleaned": true
+        },
+        "then": "Jack/Conductor Damage",
+        "steps": [
+            "Try different jack",
+            "Check balance",
+            "Replace cable"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "gpu_artifacts": true,
+            "driver_updated": true
+        },
+        "then": "VRAM Hardware Stress",
+        "steps": [
+            "Downclock memory",
+            "Check cooling",
+            "RMA GPU"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "mouse_double_clicking": true
+        },
+        "then": "Microswitch Failure",
+        "steps": [
+            "Blow air under button",
+            "Check debounce time",
+            "Replace mouse"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "laptop_turns_off_movement": true
+        },
+        "then": "Loose Component/Short",
+        "steps": [
+            "Reseat RAM/SSD",
+            "Check hinges",
+            "Internal inspection"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Hardware",
+        "if": {
+            "printer_ghost_printing": true
+        },
+        "then": "Transfer Roller/Fuser Issue",
+        "steps": [
+            "Run cleaning page",
+            "Check cartridge",
+            "Replace fuser"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "word_crash_startup": true,
+            "safe_mode_works": true
+        },
+        "then": "Add-in Conflict",
+        "steps": [
+            "Disable COM Add-ins",
+            "Reset Normal.dotm",
+            "Repair Office"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "windows_update_error": true,
+            "internet_ok": true
+        },
+        "then": "Update Catalog Corruption",
+        "steps": [
+            "Run Troubleshooter",
+            "Clear SoftwareDistribution",
+            "Run SFC"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "browser_slow": true,
+            "chrome_tabs_many": true
+        },
+        "then": "Browser Memory Leak",
+        "steps": [
+            "Clear cache/cookies",
+            "Disable AdBlock",
+            "Restart browser"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "pdf_wont_open": true,
+            "adobe_installed": true
+        },
+        "then": "File Association Error",
+        "steps": [
+            "Open With... -> Set Default",
+            "Reinstall Adobe",
+            "Check file extension"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "teams_glitchy": true,
+            "audio_works": true,
+            "video_lag": true
+        },
+        "then": "Teams Cache Issue",
+        "steps": [
+            "Clear %appdata%/Microsoft/Teams",
+            "Disable GPU accel",
+            "Restart app"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "excel_not_responding": true,
+            "large_file": true
+        },
+        "then": "Grid Calculation Limit",
+        "steps": [
+            "Disable Auto-Calc",
+            "Remove formats",
+            "Check formulas"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "app_missing_dll": true
+        },
+        "then": "Runtime Library Missing",
+        "steps": [
+            "Install Visual C++ Redist",
+            "Run DirectX web install",
+            "Reinstall app"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "desktop_icons_large": true,
+            "resolution_low": true
+        },
+        "then": "Display Driver Generic",
+        "steps": [
+            "Install OEM driver",
+            "Adjust resolution",
+            "Reboot"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "file_explorer_hangs": true,
+            "network_drive_mapped": true
+        },
+        "then": "Drive Timeout",
+        "steps": [
+            "Disconnect network drives",
+            "Check server",
+            "Restart Explorer"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "font_not_showing": true,
+            "installed": true
+        },
+        "then": "Font Cache Error",
+        "steps": [
+            "Stop Font Cache svc",
+            "Delete FontCache.dat",
+            "Reboot"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "startup_too_slow": true,
+            "many_icons": true
+        },
+        "then": "Excessive Startup Apps",
+        "steps": [
+            "Task Manager -> Startup",
+            "Disable non-ess",
+            "Disk Cleanup"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "java_app_fail": true,
+            "version_old": true
+        },
+        "then": "JVM Conflict",
+        "steps": [
+            "Update JRE/JDK",
+            "Set JAVA_HOME",
+            "Check bitness"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "folder_access_denied": true,
+            "is_admin": true
+        },
+        "then": "Permission Issue",
+        "steps": [
+            "Right click -> Security",
+            "Take Ownership",
+            "Grant control"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "system_restore_fail": true
+        },
+        "then": "VSS Service Error",
+        "steps": [
+            "Check Shadow Copy svc",
+            "Increase storage",
+            "Disable AV"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "taskbar_frozen": true
+        },
+        "then": "Shell Failure",
+        "steps": [
+            "Restart Explorer",
+            "AppX re-register",
+            "Check updates"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "photoshop_lag": true,
+            "scratch_disk_full": true
+        },
+        "then": "Scratch Disk Exhaustion",
+        "steps": [
+            "Clear scratch disk",
+            "Add more space",
+            "Reset preferences"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "outlook_profile_corrupt": true
+        },
+        "then": "PST/OST Corruption",
+        "steps": [
+            "Run ScanPST.exe",
+            "Create new profile",
+            "Compact data file"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "vlc_no_video": true,
+            "audio_playing": true
+        },
+        "then": "Output Module Error",
+        "steps": [
+            "Change Output to DirectX",
+            "Update drivers",
+            "Reset preferences"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "windows_search_no_results": true
+        },
+        "then": "Indexer Corrupt",
+        "steps": [
+            "Rebuild Index",
+            "Restart Search svc",
+            "Troubleshooter"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Software",
+        "if": {
+            "activation_fail": true,
+            "changed_hardware": true
+        },
+        "then": "Digital Entitlement Mismatch",
+        "steps": [
+            "Run Activation Troubleshooter",
+            "Contact MS Support",
+            "Enter new key"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "wifi_connected_no_internet": true,
+            "ping_8888_fails": true
+        },
+        "then": "ISP/Gateway Outage",
+        "steps": [
+            "Reboot modem",
+            "Contact ISP",
+            "Check DNS"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "dns_server_not_responding": true,
+            "wifi_ok": true
+        },
+        "then": "DNS Config Mismatch",
+        "steps": [
+            "Set DNS to 1.1.1.1",
+            "Flush DNS",
+            "Restart Router"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "ethernet_unplugged": true,
+            "cable_in": true
+        },
+        "then": "NIC Hardware Failure",
+        "steps": [
+            "Swap cable",
+            "Update NIC driver",
+            "Switch port"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "vpn_connecting_forever": true,
+            "network_switch": true
+        },
+        "then": "VPN Persistence Error",
+        "steps": [
+            "Restart client",
+            "Check IP pool",
+            "Flush ARP"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "ip_address_conflict": true
+        },
+        "then": "Static IP Duplicate",
+        "steps": [
+            "Set to DHCP",
+            "Release/Renew",
+            "Reboot"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "remote_desktop_refused": true,
+            "target_up": true
+        },
+        "then": "RDP Service Disabled",
+        "steps": [
+            "Enable RDP",
+            "Allow Firewall",
+            "Check Port 3389"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "slow_download": true,
+            "upload_ok": true
+        },
+        "then": "Throttling/Congestion",
+        "steps": [
+            "Stop background apps",
+            "Reboot modem",
+            "Use cable"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "website_unreachable": true,
+            "time_incorrect": true
+        },
+        "then": "SSL Time Mismatch",
+        "steps": [
+            "Sync PC date/time",
+            "Check BIOS",
+            "Check CMOS"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "ping_high": true,
+            "gaming_lag": true
+        },
+        "then": "Network Jitter",
+        "steps": [
+            "Use wired connection",
+            "Enable QoS",
+            "Bypass VPN"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "printer_offline": true,
+            "ping_succeeds": true
+        },
+        "then": "SNMP Protocol Error",
+        "steps": [
+            "Disable SNMP",
+            "Reinstall port",
+            "Check printer IP"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "nas_not_accessible": true,
+            "ip_pingable": true
+        },
+        "then": "SMB Mismatch",
+        "steps": [
+            "Enable SMB 1.0/2.0",
+            "Check Discovery",
+            "Map drive"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "proxy_error": true,
+            "browser_fail": true
+        },
+        "then": "Ghost Proxy",
+        "steps": [
+            "Disable Proxy settings",
+            "Winsock Reset",
+            "Adware scan"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "wifi_disconnects_frequently": true,
+            "far_from_router": true
+        },
+        "then": "Signal Attenuation",
+        "steps": [
+            "Install Extender",
+            "Move router",
+            "2.4GHz switch"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "mac_address_blocked": true
+        },
+        "then": "Router Restriction",
+        "steps": [
+            "Check MAC Filter",
+            "Contact Admin",
+            "Reset Router"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "ssh_connection_reset": true
+        },
+        "then": "Security Key Change",
+        "steps": [
+            "Remove old key",
+            "Check SSH svc",
+            "Check Firewall"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "ipv6_no_access": true
+        },
+        "then": "IPv6 Config Fail",
+        "steps": [
+            "Disable IPv6",
+            "Check support",
+            "Check Tunnels"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "network_discovery_off": true
+        },
+        "then": "Discovery Service Off",
+        "steps": [
+            "Enable Discovery",
+            "Start SSDP svc",
+            "Private Network"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "dhcp_lookup_failed": true
+        },
+        "then": "DHCP Pool Exhausted",
+        "steps": [
+            "Restart router",
+            "Increase pool",
+            "Static IP"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "voip_choppy_voice": true
+        },
+        "then": "UDP Packet Loss",
+        "steps": [
+            "Check jitter",
+            "QoS Voice",
+            "Upgrade speed"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Network",
+        "if": {
+            "firewall_blocking_local": true
+        },
+        "then": "Intranet Rule Error",
+        "steps": [
+            "Add Exception",
+            "Reset Firewall",
+            "Check AV"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "phishing_email_detected": true
+        },
+        "then": "Social Engineering",
+        "steps": [
+            "Don't click",
+            "Report IT",
+            "Delete"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "unusual_login_attempt": true,
+            "location_foreign": true
+        },
+        "then": "Account Breach",
+        "steps": [
+            "Change PWD",
+            "Revoke sessions",
+            "Enable 2FA"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "virus_alert_triggered": true
+        },
+        "then": "Malware Block",
+        "steps": [
+            "Quarantine",
+            "Full scan",
+            "Clean apps"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "bitlocker_recovery_needed": true
+        },
+        "then": "TPM Integrity Change",
+        "steps": [
+            "Enter key",
+            "Check hardware",
+            "Check TPM"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "password_expired": true
+        },
+        "then": "Policy Expired",
+        "steps": [
+            "Reset ink",
+            "Wait for sync",
+            "New password"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "suspicious_process_running": true,
+            "cpu_usage_high": true
+        },
+        "then": "Trojan Miner",
+        "steps": [
+            "Kill process",
+            "Malwarebytes scan",
+            "Check startup"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "ssl_expired_on_server": true
+        },
+        "then": "Security Certificate Lapse",
+        "steps": [
+            "Renew Cert",
+            "Auto-renew logic",
+            "Notify Admin"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "usb_denied_access": true
+        },
+        "then": "DLP Restriction",
+        "steps": [
+            "Check policy",
+            "Cloud storage",
+            "Temp access"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "encryption_too_slow": true
+        },
+        "then": "AES-NI BIOS Issue",
+        "steps": [
+            "Enable AES-NI",
+            "Check software",
+            "Wait"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "two_factor_code_fail": true,
+            "time_desync": true
+        },
+        "then": "OTP Time Inaccuracy",
+        "steps": [
+            "Sync phone/PC time",
+            "Backup code",
+            "Re-add MFA"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "brute_force_signs": true
+        },
+        "then": "Attack Log Alert",
+        "steps": [
+            "Block IP",
+            "Limit login",
+            "Alert SecOps"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "ransomware_note_found": true
+        },
+        "then": "Critical Breach",
+        "steps": [
+            "Isolate network",
+            "No ransom",
+            "DR consult"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "credential_leak_alert": true
+        },
+        "then": "Identity Compromise",
+        "steps": [
+            "Change all PWDs",
+            "Check Pwned",
+            "Bank monitor"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "firewall_disabled_user": true
+        },
+        "then": "Policy Violation",
+        "steps": [
+            "Re-enable",
+            "Check AV",
+            "Scan mods"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "uac_prompting_endlessly": true
+        },
+        "then": "Installer Loop",
+        "steps": [
+            "UAC Default",
+            "Complete installs",
+            "Reboot"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "browser_redirects": true
+        },
+        "then": "Hierarchical Adware",
+        "steps": [
+            "Reset browser",
+            "Check hosts file",
+            "Full scan"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "microphone_active_unauthorized": true
+        },
+        "then": "Spyware Infection",
+        "steps": [
+            "Check privacy settings",
+            "Kill process",
+            "Full scan"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "windows_firewall_wont_start": true
+        },
+        "then": "Service Hijacking",
+        "steps": [
+            "Check BFE service",
+            "Registry repair",
+            "Offline scan"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "webcam_light_on_idle": true
+        },
+        "then": "Remote Access Trojan",
+        "steps": [
+            "Cover camera",
+            "Unplug network",
+            "Deep scan"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Security",
+        "if": {
+            "unknown_certificate_authority": true
+        },
+        "then": "MITM Attempt",
+        "steps": [
+            "Check cert store",
+            "Remove CA",
+            "Check network"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Cloud",
+        "if": {
+            "onedrive_sync_stuck": true,
+            "filename_invalid": true
+        },
+        "then": "Path Violation",
+        "steps": [
+            "Rename file",
+            "Shorten path",
+            "Restart"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Cloud",
+        "if": {
+            "outlook_not_syncing": true,
+            "mailbox_full": true
+        },
+        "then": "Quota Full",
+        "steps": [
+            "Archive email",
+            "Empty Bin",
+            "Increase space"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Cloud",
+        "if": {
+            "sharepoint_file_locked": true
+        },
+        "then": "Concurrency Error",
+        "steps": [
+            "Ask user to close",
+            "Discard check-out",
+            "Copy"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Cloud",
+        "if": {
+            "cloud_login_loop": true
+        },
+        "then": "Cookie Error",
+        "steps": [
+            "Clear cache",
+            "Incognito",
+            "Reset browser"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Cloud",
+        "if": {
+            "google_drive_disconnect": true
+        },
+        "then": "Token Expired",
+        "steps": [
+            "Sign out/in",
+            "Check net",
+            "Update app"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Cloud",
+        "if": {
+            "dropbox_slow_upload": true
+        },
+        "then": "Sync Limit",
+        "steps": [
+            "Disable LAN Sync",
+            "No Limit setting",
+            "Check AV"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Cloud",
+        "if": {
+            "icloud_error_300": true
+        },
+        "then": "Account Conflict",
+        "steps": [
+            "Sign out iCloud",
+            "Reboot",
+            "Sign in"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Cloud",
+        "if": {
+            "remote_folder_missing": true
+        },
+        "then": "Externally Deleted",
+        "steps": [
+            "Check Bin",
+            "Restore version",
+            "Other devices"
+        ],
+        "priority": "High"
+    },
+    {
+        "category": "Performance",
+        "if": {
+            "cpu_at_100_percent": true
+        },
+        "then": "Update Hang",
+        "steps": [
+            "Task Mgr",
+            "Stop update svc",
+            "Cleanup"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Performance",
+        "if": {
+            "ram_usage_90_percent": true
+        },
+        "then": "Memory Leak",
+        "steps": [
+            "Restart PC",
+            "Close Chrome helper",
+            "Add RAM"
+        ],
+        "priority": "Med"
+    },
+    {
+        "category": "Performance",
+        "if": {
+            "perf_check_115": true
+        },
+        "then": "Optimization Step 115",
+        "steps": [
+            "Run Performance Monitor",
+            "Adjust Visual Effects",
+            "Reboot"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Performance",
+        "if": {
+            "perf_check_116": true
+        },
+        "then": "Optimization Step 116",
+        "steps": [
+            "Run Performance Monitor",
+            "Adjust Visual Effects",
+            "Reboot"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Performance",
+        "if": {
+            "perf_check_117": true
+        },
+        "then": "Optimization Step 117",
+        "steps": [
+            "Run Performance Monitor",
+            "Adjust Visual Effects",
+            "Reboot"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Performance",
+        "if": {
+            "perf_check_118": true
+        },
+        "then": "Optimization Step 118",
+        "steps": [
+            "Run Performance Monitor",
+            "Adjust Visual Effects",
+            "Reboot"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Performance",
+        "if": {
+            "perf_check_119": true
+        },
+        "then": "Optimization Step 119",
+        "steps": [
+            "Run Performance Monitor",
+            "Adjust Visual Effects",
+            "Reboot"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Performance",
+        "if": {
+            "perf_check_120": true
+        },
+        "then": "Optimization Step 120",
+        "steps": [
+            "Run Performance Monitor",
+            "Adjust Visual Effects",
+            "Reboot"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Performance",
+        "if": {
+            "perf_check_121": true
+        },
+        "then": "Optimization Step 121",
+        "steps": [
+            "Run Performance Monitor",
+            "Adjust Visual Effects",
+            "Reboot"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Performance",
+        "if": {
+            "perf_check_122": true
+        },
+        "then": "Optimization Step 122",
+        "steps": [
+            "Run Performance Monitor",
+            "Adjust Visual Effects",
+            "Reboot"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Performance",
+        "if": {
+            "perf_check_123": true
+        },
+        "then": "Optimization Step 123",
+        "steps": [
+            "Run Performance Monitor",
+            "Adjust Visual Effects",
+            "Reboot"
+        ],
+        "priority": "Low"
+    },
+    {
+        "category": "Performance",
+        "if": {
+            "perf_check_124": true
+        },
+        "then": "Optimization Step 124",
+        "steps": [
+            "Run Performance Monitor",
+            "Adjust Visual Effects",
+            "Reboot"
+        ],
+        "priority": "Low"
+    }
+]

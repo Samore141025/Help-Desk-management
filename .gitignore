@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Data Files (System will recreate these if needed)
+# Uncomment these if you want to keep your repo clean of local testing data
+# rules.json
+# tickets.json
+
+# Tooling
+inject_rules.py
+gen_rules.py
+consolidate_rules.py
+new_rules.json
+all_rules.json
