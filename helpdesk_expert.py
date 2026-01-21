@@ -9,7 +9,7 @@ Waterfall Model Phases:
 4. Testing: Hardcoded logic verification and input sanitization.
 5. Deployment: Standalone Python 3.8+ portable script.
 
-Author: AI Engineer
+Author: SAMORE
 ================================================================================
 """
 
@@ -265,7 +265,7 @@ class UIHandler:
     def main_menu(self):
         while True:
             self.clear()
-            print(f"{Colors.HEADER}=== HELP DESK EXPERT PRO (125 RULES) ==={Colors.ENDC}")
+            print(f"{Colors.HEADER}=== HELP DESK EXPERT PRO ==={Colors.ENDC}")
             print("1. New Ticket  2. History  3. Admin1  4. Exit")
             choice = input("\nChoice: ").strip()
             

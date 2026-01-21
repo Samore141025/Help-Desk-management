@@ -31,7 +31,7 @@ Developed using the **Waterfall Model**, this project serves as a comprehensive 
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/[YOUR-USERNAME]/help-desk-expert-system.git
+   git clone https://github.com/Samore141025/help-desk-expert-system.git
    cd help-desk-expert-system
    ```
 
